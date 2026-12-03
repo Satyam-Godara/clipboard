@@ -2,7 +2,8 @@
 import { useState, useEffect, useRef } from "react";
 import "./App.css";
 
-const API = "https://clipboard.godara.work.gd";
+// const API = "https://clipboard.godara.work.gd";
+const API = "https://clipboard-backend-718x.onrender.com/";
 
 function App() {
   const [code, setCode] = useState("");
